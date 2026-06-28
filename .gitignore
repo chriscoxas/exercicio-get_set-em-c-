@@ -1,0 +1,7 @@
+# Pastas da IDE (Rider / Visual Studio)
+.idea/
+.vs/
+
+# Arquivos de compilação do C#
+bin/
+obj/ 
